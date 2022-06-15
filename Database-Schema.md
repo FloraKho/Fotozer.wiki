@@ -19,7 +19,6 @@ https://drawsql.app/pepperdine/diagrams/fotozer#
 | imgURL      | text        | not null                  |
 | title       | varchar(50) | not null                  |
 | description | text        |                           |
-| views       | integer     | not null, defaultValue: 0 |
 | userId      | integer     | not null, foreign key     |
 | createdAt   | date        | not null                  |
 | updatedAt   | date        | not null                  |
