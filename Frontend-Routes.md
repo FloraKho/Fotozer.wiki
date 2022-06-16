@@ -23,3 +23,14 @@ users can easily upload photos to Fotozer.
 * Delete /api/comments/:commentId
 
 
+# Favorites
+* /api/faves/:photoId
+* /api/faves/add
+
+
+# Albums
+* /api/ablums
+* /api/ablums/:albumsId
+* /api/ablums/create
+
+
