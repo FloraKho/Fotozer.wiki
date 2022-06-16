@@ -1,5 +1,3 @@
-<img width="1297" alt="Screen Shot 2022-06-08 at 16 51 12" src="https://user-images.githubusercontent.com/91162637/172736930-77c259bc-fd6d-4470-acca-bd3b9c96ef75.png">
-https://drawsql.app/pepperdine/diagrams/fotozer#
 
 
 # Users
