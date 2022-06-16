@@ -10,4 +10,12 @@
 *  /comments/photos/:photoId
 *  /comments
 *  /comments/:commentId
-*  /comments/:commentId
+
+# Favorites
+* /faves/:photoId
+* /faves/add
+
+# Albums
+* /ablums
+* /ablums/:albumsId
+* /ablums/create
