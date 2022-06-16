@@ -1,4 +1,6 @@
 
+<img width="1322" alt="Screen Shot 2022-06-15 at 17 44 06" src="https://user-images.githubusercontent.com/91162637/173965553-9f3ee118-46f6-47bc-b2ee-a95d5d1b1feb.png">
+
 
 # Users
 | column name    | data type    | details               |
@@ -67,3 +69,7 @@
 * `ablumId` references `Albums` table
 * `photoId` references `Photos` table
 * Ablum has many photos, photo belongs to many albums. Albums and Photos are many to many relationships.
+
+
+
+Link: https://drawsql.app/pepperdine/diagrams/fotozer
