@@ -9,7 +9,7 @@
 - Fotozer is a platform for conveniently sharing photos. Every user who has a casual interest in photography can create their own photo galleries and discover creative photography. 
 - There is explore page for Fotozer. On the explore page, users could explore the photos created around the world. The photos will display randomly.
 - Your photostream is a collection of media that belongs solely to the user. Users can read all photos they have. 
-- Fotozer's photostream is like a flash drive to a photo lover. You can easily upload photos to Fotozer.
+- Fotozer's photostream is like a flash drive to a photo lover. User can easily upload photos to Fotozer.
 - Title is required for each photo, and the description is optional. Logged-in users are able to edit the title and description.
 - Using a delete button, user can delete their own photo on the photo detail page. 
 
