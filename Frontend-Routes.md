@@ -1,4 +1,4 @@
-# PHOTOS
+# Photos
 
 * /photos/photostream
 Logged-in users are able to view all your content here.
@@ -17,4 +17,5 @@ users can easily upload photos to Fotozer.
 * CREATE: /comments
 * Update /comments/:commentId
 * Delete /comments/:commentId
+
 
