@@ -1,1 +1,1 @@
-Welcome to the Fotozer wiki!
+Welcome to the Fotozer wiki!!
