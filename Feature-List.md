@@ -8,6 +8,7 @@
 # Photos 
 - Logged-in users are able to create, read, update, and delete.
 - Logged-in users are able to read their photos with the title and description if provided.
+- Logged-in users can use URL link to upload photos.
 
 # Comments
 - Logged-in users are able to create comments.
