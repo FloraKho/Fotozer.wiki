@@ -15,8 +15,8 @@
 
 # Photos
 * `POST /api/photos` - upload a new image
-* `GET /photos/:photoId` - read specific photo information
-* `PUT /photos/:photoId` - edit photo information (title and description)
+* `GET /api/photos/:photoId` - read specific photo information
+* `PUT /api/photos/:photoId` - edit photo information (title and description)
 * `DELETE /photos/:photoId` - delete photo
 
 # Comments
