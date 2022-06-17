@@ -41,7 +41,7 @@
 * Albums display `GET /api/users/:userId/albums`
 * Create new albums `POST /api/albums`
 
-# Single Albums /albums/:albumId
+# Single Album /albums/:albumId
 * Display all picture in specific albums `GET /api/albums/:albumId`
 * Delete album `DELETE /api/albums/:albumId`
 * Remove photo or Change album name `PUT /api/albums/:albumId`
