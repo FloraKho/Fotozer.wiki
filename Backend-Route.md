@@ -9,10 +9,10 @@
 * `DELETE /photos/:photoId` - delete photo
 
 # Comments
-*  POST/api/comments/photos/:photoId
-*  GET /api/comments/photos/:photoId
-*  PUT /api/comments/:commentId
-*  DELETE /api/comments/:commentId
+* `POST /api/comments/photos/:photoId` - write comment for a photo
+* `GET /api/comments/photos/:photoId` - get all comments for a photo
+* `PUT /api/comments/:commentId` - edit comment (user only)
+* `DELETE /api/comments/:commentId` - delete comment (user only)
 
 # Favorites
 * GET /faves/:photoId
