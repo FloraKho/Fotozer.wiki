@@ -1,6 +1,8 @@
 # Users
 * `POST /api/users/` - sign up a new user
 * `GET /api/users/:userId/photos` - get users' photos
+* `GET /api/users/:userId/albums` - display users' albums
+* `GET /api/users/:userId/favorites` - read users' favorites' images
 
 # Session
 * `POST /api/session` - log in to user's account
@@ -24,12 +26,11 @@
 * `DELETE /api/comments/:commentId` - delete comment (user only)
 
 # Favorites
-* `GET /api/favorites/users/:userId` - read all favorites' images
+
 * `POST /api/favorites` - add photo to favorites
 * `DELETE /api/favorites/:favoritesId` - unlike photo
 
 # Albums
-* `GET /api/albums/users/:userId` - display all albums
 * `GET /api/albums/:albumId` - display album's images
 * `POST /api/albums` - create a new album
 * `PUT /api/albums/:albumId` - add/remove photo from an album
