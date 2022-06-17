@@ -1,21 +1,25 @@
 # Explore
-* /explore
+* GET /api/explore
 
 # Photos
-* /photos/photostream
-* /photos/:photoId
-* /photos/upload
+* POST /api/photos/upload
+* GET /api/photos/photostream
+* GET /photos/:photoId
+* POST /photos/:photoId
+* DELETE /photos/:photoId
 
 # Comments
-*  /comments/photos/:photoId
-*  /comments
-*  /comments/:commentId
+*  POST/api/comments/photos/:photoId
+*  GET /api/comments/photos/:photoId
+*  PUT /api/comments/:commentId
+*  DELETE /api/comments/:commentId
 
 # Favorites
-* /faves/:photoId
-* /faves/add
+* GET /faves/:photoId
+* POST /faves/add
 
 # Albums
-* /ablums
-* /ablums/:albumsId
-* /ablums/create
+* GET /api/albums
+* PUT /api/albums/:albumsId
+* POST /api/albums/create
+* DELETE /api/albums/:albumsID
