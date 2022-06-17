@@ -14,7 +14,7 @@
 * Navigation
 * Galleries `GET /api/explore`
 
-# Photostream /photos/photostream
+# Photostream /photostream
 * Navigation (sessionUser only)
 * photostream (user only) `GET /api/photos`
 
