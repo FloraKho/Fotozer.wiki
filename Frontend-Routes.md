@@ -20,41 +20,28 @@
 
 # UploadPage /photos/upload
 * upload form `POST /api/photos/upload`
+* Albums select form `POST /api/albums`
 
-# PhotoDetailPage
+# PhotoDetailPage /photos/:photoId
 * Photo Display `GET /api/photos/:photoId`
-* Delete Modal `DELETE /api/photos/:photoId`
+* Delete Modal (photo.userId === sessionUser.id)`DELETE /api/photos/:photoId`
+* Click Favorite `POST /api/favorites/photos/:photoId`
+* Clicked Favorite `GET /api/favorites/users/:userId`
 * Edit photo information `PUT /api/photos/:photoId`
 * Comment Form `POST /api/comments/photos/:photoId`
-* Comments display `GET /api/comments`
-
-* /photos/photostream
-Logged-in users are able to view all your content here.
-
-* /photos/:photoId
-Show specific photo with image, title, and description;
-Users are able to edit the title and description;
-Users are able to delete a specific photo.
-
-* /photos/upload
-users can easily upload photos to Fotozer.
+* Comments display `GET /api/comments/photos/:photoId`
+* Edit logged in user's comment `PUT /api/comments/:commentId`
+* Delete comment `DELETE /api/comments/:commentId`
 
 
-# Comments
-* READ: /comments/photos/:photoId
-* CREATE: /comments
-* Update /comments/:commentId
-* Delete /comments/:commentId
+# Favorites /favorites
+* Display all images that like `GET /api/favorites`
+* unlike photo `DELETE /api/favorites/:favoritesId`
 
+# Albums /albums
+* Albums display `GET /api/albums`
 
-# Favorites
-* /faves/:photoId
-* /faves/add
-
-
-# Albums
-* /ablums
-* /ablums/:albumsId
-* /ablums/create
-
+# Single Albums /albums/:albumsId
+* Display all picture in specific albums `GET /api/albums/:albumsId`
+* Delete album `DELETE /api/albums/:
 
