@@ -1,5 +1,12 @@
-# Explore
-* /explore
+# Landing Page /
+* Navigation
+* Introduction
+* User Authentication
+
+
+# ExplorePage
+* Navigation
+
 
 
 # Photos
