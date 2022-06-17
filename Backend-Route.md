@@ -1,12 +1,12 @@
 # Explore
-* GET /api/explore
+* `GET /api/explore` - get all images in database
 
 # Photos
-* POST /api/photos/upload
-* GET /api/photos/photostream
-* GET /photos/:photoId
-* POST /photos/:photoId
-* DELETE /photos/:photoId
+* `POST /api/photos/upload` - upload a new image
+* `GET /api/photos/photostream` - get user's all images
+* `GET /photos/:photoId` - read specific photo information
+* `PUT /photos/:photoId` - edit photo information (title and description)
+* `DELETE /photos/:photoId` - delete photo
 
 # Comments
 *  POST/api/comments/photos/:photoId
