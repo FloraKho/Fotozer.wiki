@@ -8,7 +8,7 @@
 * `Get /api/demouser` - log in as demo user
 
 # Explore
-* `GET /api/explore` - get all images in database
+* `GET /api/explore` - get all images in database (in the /explore page only)
 
 # Photos
 * `POST /api/photos` - upload a new image
