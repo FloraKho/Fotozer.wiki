@@ -18,6 +18,15 @@
 * Navigation (sessionUser only)
 * photostream (user only) `GET /api/photos/photostream`
 
+# UploadPage /photos/upload
+* upload form `POST /api/photos/upload`
+
+# PhotoDetailPage
+* Photo Display `GET /api/photos/:photoId`
+* Delete Modal `DELETE /api/photos/:photoId`
+* Edit photo information `PUT /api/photos/:photoId`
+* Comment Form `POST /api/comments/:commentId`
+
 * /photos/photostream
 Logged-in users are able to view all your content here.
 
