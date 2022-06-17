@@ -1,3 +1,12 @@
+# Users
+* `POST /api/users/` - sign up a new user
+
+# Session
+* `POST /api/session` - log in to user's account
+* `DELETE /api/session` - log out to user's account
+* `GET /api/session` - restore session user
+* `Get /api/demouser` - log in as demo user
+
 # Explore
 * `GET /api/explore` - get all images in database
 
