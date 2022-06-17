@@ -3,13 +3,20 @@
 * Introduction
 * User Authentication
 
+# Login Page /login
+* Login Form `POST /api/session` 
+* Demouser `GET /api/demouser`
 
-# ExplorePage
+# Signup Page /signup
+* Signup Form `POST /api/users`
+
+# ExplorePage /explore
 * Navigation
+* Galleries `GET /api/explore`
 
-
-
-# Photos
+# Photostream /photos/photostream
+* Navigation (sessionUser only)
+* photostream (user only) `GET /api/photos/photostream`
 
 * /photos/photostream
 Logged-in users are able to view all your content here.
