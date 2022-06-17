@@ -16,7 +16,7 @@
 
 # Photostream /photos/photostream
 * Navigation (sessionUser only)
-* photostream (user only) `GET /api/photos/photostream`
+* photostream (user only) `GET /api/photos`
 
 # UploadPage /photos/upload
 * upload form `POST /api/photos`
