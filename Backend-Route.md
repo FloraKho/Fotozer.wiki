@@ -11,7 +11,7 @@
 * `GET /api/explore` - get all images in database
 
 # Photos
-* `POST /api/photos/upload` - upload a new image
+* `POST /api/photos` - upload a new image
 * `GET /api/photos/photostream` - get user's all images
 * `GET /photos/:photoId` - read specific photo information
 * `PUT /photos/:photoId` - edit photo information (title and description)
