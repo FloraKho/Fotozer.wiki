@@ -27,7 +27,7 @@
 * Delete Modal (photo.userId === sessionUser.id)`DELETE /api/photos/:photoId`
 * Click Favorite `POST /api/favorites/photos/:photoId` 
 * Edit photo information `PUT /api/photos/:photoId`
-* Comment Form `POST /api/comments/photos/:photoId`
+* Comment Form `POST /api/comments`
 * Comments display `GET /api/comments/photos/:photoId`
 * Edit logged in user's comment `PUT /api/comments/:commentId`
 * Delete comment `DELETE /api/comments/:commentId`
