@@ -1,5 +1,6 @@
 # Users
 * `POST /api/users/` - sign up a new user
+* `GET /api/users/:userId/photos` - get users' photos
 
 # Session
 * `POST /api/session` - log in to user's account
@@ -12,7 +13,6 @@
 
 # Photos
 * `POST /api/photos` - upload a new image
-* `GET /api/photos` - get user's all images
 * `GET /photos/:photoId` - read specific photo information
 * `PUT /photos/:photoId` - edit photo information (title and description)
 * `DELETE /photos/:photoId` - delete photo
