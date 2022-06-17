@@ -16,11 +16,11 @@
 
 # Photostream /photostream
 * Navigation (sessionUser only)
-* photostream (user only) `GET /api/photos`
+* photostream (user only) `GET /api/users/:userId/photos`
 
 # UploadPage /photos/upload
 * upload form `POST /api/photos`
-* Albums select form `PUT /api/albums/photos/photoId`
+* Albums select form `PUT /api/albums/:albumId`
 
 # PhotoDetailPage /photos/:photoId
 * Photo Display `GET /api/photos/:photoId`(include favorites table)
@@ -34,11 +34,11 @@
 
 
 # Favorites /favorites
-* Display all images that like `GET /api/favorites/users/:userId`
+* Display all images that like `GET /api/users/:userId/favorites`
 * unlike photo `DELETE /api/favorites/:favoritesId`
 
 # Albums /albums
-* Albums display `GET /api/albums/users/:userId`
+* Albums display `GET /api/users/:userId/albums`
 * Create new albums `POST /api/albums`
 
 # Single Albums /albums/:albumId
