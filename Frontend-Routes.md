@@ -20,7 +20,7 @@
 
 # UploadPage /photos/upload
 * upload form `POST /api/photos/upload`
-* Albums select form `EDIT /api/albums/photos/photoId`
+* Albums select form `PUT /api/albums/photos/photoId`
 
 # PhotoDetailPage /photos/:photoId
 * Photo Display `GET /api/photos/:photoId`
