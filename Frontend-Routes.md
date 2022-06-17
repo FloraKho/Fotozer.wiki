@@ -1,36 +1,36 @@
 # Explore
-* /api/explore
+* /explore
 
 
 # Photos
 
-* /api/photos/photostream
+* /photos/photostream
 Logged-in users are able to view all your content here.
 
-* /api/photos/:photoId
+* /photos/:photoId
 Show specific photo with image, title, and description;
 Users are able to edit the title and description;
 Users are able to delete a specific photo.
 
-* /api/photos/upload
+* /photos/upload
 users can easily upload photos to Fotozer.
 
 
 # Comments
-* READ: /api/comments/photos/:photoId
-* CREATE: /api/comments
-* Update /api/comments/:commentId
-* Delete /api/comments/:commentId
+* READ: /comments/photos/:photoId
+* CREATE: /comments
+* Update /comments/:commentId
+* Delete /comments/:commentId
 
 
 # Favorites
-* /api/faves/:photoId
-* /api/faves/add
+* /faves/:photoId
+* /faves/add
 
 
 # Albums
-* /api/ablums
-* /api/ablums/:albumsId
-* /api/ablums/create
+* /ablums
+* /ablums/:albumsId
+* /ablums/create
 
 
