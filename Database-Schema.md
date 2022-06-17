@@ -1,4 +1,4 @@
-<img width="1107" alt="Screen Shot 2022-06-16 at 17 09 26" src="https://user-images.githubusercontent.com/91162637/174197675-2a0d2a9e-1ea4-4d98-831c-1c9b7cf28aa9.png">
+<img width="1301" alt="Screen Shot 2022-06-16 at 21 11 28" src="https://user-images.githubusercontent.com/91162637/174223323-4f0303a4-429c-46d9-84a0-38712913022f.png">
 
 
 # Users
@@ -46,6 +46,10 @@
 | photoId     | integer   | not null, foreign key |
 | createdAt   | date      | not null              |
 | updatedAt   | date      | not null              |
+* `userId` references `Users` table
+* `photoId` references `Photos` table
+A user can have many favorites
+A photo can have many favorites
 
 # Albums
 | column name | data type   | details               |
@@ -55,7 +59,8 @@
 | userId      | integer     | not null, foreign key |
 | createdAt   | date        | not null              |
 | updatedAt   | date        | not null              |
-
+* `userId` references `Users` table
+* A user can have many albums.
 
 # Album_photos
 | column name | data type | details               |
