@@ -23,10 +23,9 @@
 * Albums select form `PUT /api/albums/photos/photoId`
 
 # PhotoDetailPage /photos/:photoId
-* Photo Display `GET /api/photos/:photoId`
+* Photo Display `GET /api/photos/:photoId`(include favorites table)
 * Delete Modal (photo.userId === sessionUser.id)`DELETE /api/photos/:photoId`
-* Click Favorite `POST /api/favorites/photos/:photoId`
-* Clicked Favorite `GET /api/favorites/users/:userId`
+* Click Favorite `POST /api/favorites/photos/:photoId` 
 * Edit photo information `PUT /api/photos/:photoId`
 * Comment Form `POST /api/comments/photos/:photoId`
 * Comments display `GET /api/comments/photos/:photoId`
