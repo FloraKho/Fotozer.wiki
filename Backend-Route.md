@@ -18,7 +18,7 @@
 * `DELETE /photos/:photoId` - delete photo
 
 # Comments
-* `POST /api/comments/photos/:photoId` - write comment for a photo
+* `POST /api/comments` - write comment for a photo
 * `GET /api/comments/photos/:photoId` - get all comments for a photo
 * `PUT /api/comments/:commentId` - edit comment (user only)
 * `DELETE /api/comments/:commentId` - delete comment (user only)
@@ -26,7 +26,7 @@
 # Favorites
 * `GET /api/favorites/users/:userId` - if user already clicked fav before, the fav will highlight
 * `GET /api/favorites` - read all favorites' images
-* `POST /api/favorites/photos/:photoId` - add photo to favorites
+* `POST /api/favorites/:photoId` - add photo to favorites
 * `DELETE /api/favorites/:favoritesId` - unlike photo
 
 # Albums
