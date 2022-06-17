@@ -19,7 +19,7 @@
 * photostream (user only) `GET /api/photos/photostream`
 
 # UploadPage /photos/upload
-* upload form `POST /api/photos/upload`
+* upload form `POST /api/photos`
 * Albums select form `PUT /api/albums/photos/photoId`
 
 # PhotoDetailPage /photos/:photoId
