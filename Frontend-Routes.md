@@ -25,7 +25,8 @@
 * Photo Display `GET /api/photos/:photoId`
 * Delete Modal `DELETE /api/photos/:photoId`
 * Edit photo information `PUT /api/photos/:photoId`
-* Comment Form `POST /api/comments/:commentId`
+* Comment Form `POST /api/comments/photos/:photoId`
+* Comments display `GET /api/comments`
 
 * /photos/photostream
 Logged-in users are able to view all your content here.
