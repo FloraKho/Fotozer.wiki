@@ -20,7 +20,7 @@
 
 # UploadPage /photos/upload
 * upload form `POST /api/photos/upload`
-* Albums select form `POST /api/albums`
+* Albums select form `EDIT /api/albums/photos/photoId`
 
 # PhotoDetailPage /photos/:photoId
 * Photo Display `GET /api/photos/:photoId`
@@ -39,9 +39,11 @@
 * unlike photo `DELETE /api/favorites/:favoritesId`
 
 # Albums /albums
-* Albums display `GET /api/albums`
+* Albums display `GET /api/albums/users/:userId`
+* Create new albums `POST /api/albums`
 
-# Single Albums /albums/:albumsId
-* Display all picture in specific albums `GET /api/albums/:albumsId`
-* Delete album `DELETE /api/albums/:
+# Single Albums /albums/:albumId
+* Display all picture in specific albums `GET /api/albums/:albumId`
+* Delete album `DELETE /api/albums/:albumId`
+* Remove photo or Change album name `PUT /api/albums/:albumId`
 
