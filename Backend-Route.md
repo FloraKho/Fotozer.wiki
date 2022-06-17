@@ -15,11 +15,14 @@
 * `DELETE /api/comments/:commentId` - delete comment (user only)
 
 # Favorites
-* GET /faves/:photoId
-* POST /faves/add
+* `GET /api/favorites/users/:userId` - if user already clicked fav before, the fav will highlight
+* `GET /api/favorites` - read all favorites' images
+* `POST /api/favorites/photos/:photoId` - add photo to favorites
+* `DELETE /api/favorites/:favoritesId` - unlike photo
 
 # Albums
-* GET /api/albums
-* PUT /api/albums/:albumsId
-* POST /api/albums/create
-* DELETE /api/albums/:albumsID
+* `GET /api/albums/users/:userId` - display all albums
+* `GET /api/albums/:albumId` - display album's images
+* `POST /api/albums` - create a new album
+* `PUT /api/albums/photos/photoId` - add/remove photo from a album`
+* `DELETE /api/albums/:albumId` - delete album
