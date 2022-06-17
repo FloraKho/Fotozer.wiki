@@ -33,5 +33,5 @@
 * `GET /api/albums/users/:userId` - display all albums
 * `GET /api/albums/:albumId` - display album's images
 * `POST /api/albums` - create a new album
-* `PUT /api/albums/photos/photoId` - add/remove photo from a album`
+* `PUT /api/albums/photos/photoId` - add/remove photo from an album
 * `DELETE /api/albums/:albumId` - delete album
