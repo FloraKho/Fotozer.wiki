@@ -1,7 +1,7 @@
 # Landing Page /
 * Navigation
 * Introduction
-* User Authentication
+* User Authentication 
 
 # Login Page /login
 * Login Form `POST /api/session` 
