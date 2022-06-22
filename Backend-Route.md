@@ -2,7 +2,7 @@
 * `POST /api/users/` - sign up a new user
 * `GET /api/users/:userId/photos` - get users' photos
 * `GET /api/users/:userId/albums` - display users' albums
-* `GET /api/users/:userId/favorites` - read users' favorites' images
+* `GET /api/users/:userId/favorites` - read users' favorites images
 
 # Session
 * `POST /api/session` - log in to user's account
