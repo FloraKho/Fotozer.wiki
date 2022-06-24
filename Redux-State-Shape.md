@@ -1,4 +1,4 @@
-store = {
+`store = {
     session: {
         id,
         username,
@@ -29,4 +29,4 @@ store = {
            
         },
     allImages: [array of images for the splash page potentially, or all images for a specific album]
-}
+}`
