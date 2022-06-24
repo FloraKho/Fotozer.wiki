@@ -15,7 +15,8 @@
 * Galleries `GET /api/explore`
 
 # Photostream /photostream
-* Navigation (sessionUser only)
+* Banner
+* Second Navigation
 * photostream (user only) `GET /api/users/:userId/photos`
 
 # UploadPage /photos/upload
@@ -34,10 +35,14 @@
 
 
 # Favorites /favorites
+* Banner
+* Second Navigation
 * Display all images that like `GET /api/users/:userId/favorites`
 * unlike photo `DELETE /api/favorites/:favoritesId`
 
 # Albums /albums
+* Banner
+* Second Navigation
 * Albums display `GET /api/users/:userId/albums`
 * Create new albums `POST /api/albums`
 
