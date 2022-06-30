@@ -53,7 +53,7 @@
 A user can have many favorites
 A photo can have many favorites
 
-# Albums
+# Future Focus: Albums
 | column name | data type   | details               |
 |-------------|-------------|-----------------------|
 | id          | integer     | primary key, not null |
@@ -64,7 +64,7 @@ A photo can have many favorites
 * `userId` references `Users` table
 * A user can have many albums.
 
-# Album_photos
+# Future Focus: Album_photos
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
