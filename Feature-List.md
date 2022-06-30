@@ -19,8 +19,10 @@
 - On the photo detail page, users can view all the comments for a specific photo.
 
 # Favourites
-- Fotozer platform allows users to explore others' photos. Logged-in users can fav an image that he/she really want to save for later. The logged-in user could click the "heart" button to save it to Favourites and unclick the "heart" button to remove photos from favorites.
+- Fotozer platform allows users to explore others' photos. Logged-in users can fav an image that he/she really want to save for later. The logged-in user could click the "star" button to save it to Favourites and unclick the "star" button to remove photos from favorites.
 - When you fav a photo on Fotozer, it automatically appears in the "Faves" tab.
+
+**Future Focus:**
 
 # Albums
 - Fotozer has a function that users are able to organize photos through albums. 
