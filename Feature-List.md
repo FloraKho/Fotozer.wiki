@@ -24,7 +24,7 @@
 
 
 
-# Albums **Future Focus:**
+# **Future Focus:** Albums 
 - Fotozer has a function that users are able to organize photos through albums. 
 - Logged-in users are able to create and delete albums.
 - It is easy for users to add and remove photos from an album.
