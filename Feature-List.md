@@ -22,6 +22,8 @@
 - Fotozer platform allows users to explore others' photos. Logged-in users can fav an image that he/she really want to save for later. The logged-in user could click the "star" button to save it to Favourites and unclick the "star" button to remove photos from favorites.
 - When you fav a photo on Fotozer, it automatically appears in the "Faves" tab.
 
+# Search
+- There is a search bar. Enter search, you can enter a photo's title or photographer's username to find the photos.
 
 
 # **Future Focus:** Albums 
