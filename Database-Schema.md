@@ -1,5 +1,5 @@
 
-<img width="1340" alt="Screen Shot 2022-06-17 at 08 50 11" src="https://user-images.githubusercontent.com/91162637/174333263-a8fdb92c-7360-4057-a9ae-ed70304eec30.png">
+<img width="1240" alt="Screen Shot 2022-08-31 at 10 26 30" src="https://user-images.githubusercontent.com/91162637/187741527-2b71494b-4f4d-4756-bc76-d95012a35c4c.png">
 
 
 
@@ -21,6 +21,7 @@
 | title       | varchar(50) | not null                  |
 | description | text        |                           |
 | userId      | integer     | not null, foreign key     |
+| albumId     | integer     | not null, foreign key     |
 | createdAt   | date        | not null                  |
 | updatedAt   | date        | not null                  |
 * `userId` references `Users` table
@@ -53,7 +54,7 @@
 A user can have many favorites
 A photo can have many favorites
 
-# Future Focus: Albums
+# Albums
 | column name | data type   | details               |
 |-------------|-------------|-----------------------|
 | id          | integer     | primary key, not null |
@@ -63,18 +64,6 @@ A photo can have many favorites
 | updatedAt   | date        | not null              |
 * `userId` references `Users` table
 * A user can have many albums.
-
-# Future Focus: Album_photos
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| albumId     | integer   | foreign key,not null  |
-| photoId     | integer   | foreign key, not null |
-| createdAt   | date      | not null              |
-| updatedAt   | date      | not null              |
-* `ablumId` references `Albums` table
-* `photoId` references `Photos` table
-* Ablum has many photos, photo belongs to many albums. Albums and Photos are many to many relationships.
 
 
 
