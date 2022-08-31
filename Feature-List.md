@@ -25,6 +25,8 @@
 # Search
 - There is a search bar. Enter search, you can enter a photo's title or photographer's username to find the photos.
 
+# AWS implement
+- Implemented cloud storage (AWS S3 buckets) to allow users upload and share photos faster
 
 # **Future Focus:** Albums 
 - Fotozer has a function that users are able to organize photos through albums. 
