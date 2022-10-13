@@ -30,8 +30,3 @@
 * `POST /api/favorites` - add photo to favorites
 * `DELETE /api/favorites/:favoritesId` - unlike photo
 
-# Albums
-* `GET /api/albums/:albumId` - display album's images
-* `POST /api/albums` - create a new album
-* `PUT /api/albums/:albumId` - add/remove photo from an album
-* `DELETE /api/albums/:albumId` - delete album
